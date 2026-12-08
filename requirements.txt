@@ -1,0 +1,11 @@
+# Python 3.10 이상. Python 3.13 + pandas 3.1/2.3, dash 4.5/2.18에서 확인
+pandas>=2.0
+openpyxl>=3.1                   # data/*.xlsx 읽기
+dash>=2.9
+dash-bootstrap-components>=1.0
+plotly>=5.0
+simpy>=4.0                      # 혼잡도 시뮬레이션
+scikit-learn>=1.4
+
+# 워드클라우드 이미지 다시 만들 때만 (konlpy는 Java 필요)
+# wordcloud matplotlib konlpy
